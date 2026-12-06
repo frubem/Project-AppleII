@@ -12,7 +12,7 @@ The goal is to faithfully reproduce the original Apple II Rev. 0
 architecture while documenting the full hardware development process.
 
 
-1) Apple II Rev. 0 Motherboard: https://github.com/frubem/AppleII-Motherboard
+1) Apple II Rev. 0 Motherboard: https://github.com/frubem/AppleII-Motherboard-R0-V0
 2) Apple External Oscillator: https://github.com/frubem/Apple-external-oscillator
 3) ROM Adapter 2513 to 2716: https://github.com/frubem/2513CharGenAdapter
 4) ROM Adapter 9316 to 27C256: https://github.com/frubem/adapter9316-27C256

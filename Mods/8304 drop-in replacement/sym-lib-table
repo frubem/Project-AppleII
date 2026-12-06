@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "DPx304B")(type "KiCad")(uri "${KIPRJMOD}/extras/DPx304B.kicad_sym")(options "")(descr ""))
+)

@@ -1,0 +1,45 @@
+{
+    "layout": {
+        "hspace": "5mm",
+        "vspace": "5mm",
+        "cols": "2",
+        "vbonecut": "False",
+        "hbonecut": "False"
+    },
+    "tabs": {
+        "type": "full"
+    },
+    "cuts": {
+        "type": "vcuts",
+        "layer": "User.1"
+    },
+    "framing": {
+        "type": "frame",
+        "hspace": "0mm",
+        "vspace": "0mm",
+        "width": "10mm"
+    },
+    "tooling": {
+        "type": "4hole",
+        "hoffset": "2.5mm",
+        "voffset": "2.5mm",
+        "size": "1.152mm",
+        "soldermaskmargin": "0.148mm"
+    },
+    "fiducials": {
+        "type": "4fid",
+        "hoffset": "7.5mm",
+        "voffset": "2.5mm"
+    },
+    "text": {
+        "type": "simple",
+        "voffset": "5mm",
+        "text": "8T28 Module - scott@alfter.us"
+    },
+    "text2": {
+        "type": "simple",
+        "voffset": "-5mm",
+        "text": "JLCJLCJLCJLC",
+        "anchor": "mb"
+    }
+}

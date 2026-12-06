@@ -1,7 +1,7 @@
 8T28 Module
 ===========
 
-![render](./docs/render.jpg)
+![image](./images/image1.jpg)
 
 Some revisions of the Apple II (maybe just revision 0?) use the Signetics 8T28 
 quad three-state buffer.  Two of them sit between the 6502 data bus and the
